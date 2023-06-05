@@ -1,1 +1,1 @@
-Welcome to the HotSpotBnb wiki
+Welcome to the HotSpotBnb wiki!
