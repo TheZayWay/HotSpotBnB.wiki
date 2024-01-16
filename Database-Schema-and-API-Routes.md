@@ -1,4 +1,4 @@
-API Documentation
+# API Documentation
 USER AUTHENTICATION/AUTHORIZATION
 All endpoints that require authentication
 All endpoints that require a current user to be logged in.
